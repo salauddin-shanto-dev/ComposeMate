@@ -42,7 +42,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 2: Provider-Independent LLM Core
 
-- [ ] **T-03: Create `LLMServiceInterface`, `readonly` LLM DTOs, and custom LLM exception hierarchy**
+- [x] **T-03: Create `LLMServiceInterface`, `readonly` LLM DTOs, and custom LLM exception hierarchy**
   - **Depends on:** `T-02`
   - **Shell commands:**
     ```bash
@@ -62,7 +62,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     find backend/app/Services/LLM/Contracts backend/app/DTOs backend/app/Exceptions/LLM -name '*.php' -exec php -l {} +
     ```
 
-- [ ] **T-04: Implement `GeminiProvider`, `LLMManager`, and service container binding**
+- [x] **T-04: Implement `GeminiProvider`, `LLMManager`, and service container binding**
   - **Depends on:** `T-03`
   - **Shell commands:**
     ```bash

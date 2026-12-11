@@ -199,7 +199,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 6: Frontend API Integration & UX
 
-- [ ] **T-12: Implement typed `fetch` API client with `AbortController` support**
+- [x] **T-12: Implement typed `fetch` API client with `AbortController` support**
   - **Depends on:** `T-11`
   - **Shell commands:**
     ```bash
@@ -212,7 +212,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     cd frontend && npx tsc --noEmit
     ```
 
-- [ ] **T-13: Connect `App.tsx` to Laravel API with loading, error, copy, and regenerate UX**
+- [x] **T-13: Connect `App.tsx` to Laravel API with loading, error, copy, and regenerate UX**
   - **Depends on:** `T-12`
   - **Shell commands:**
     ```bash

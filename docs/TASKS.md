@@ -6,7 +6,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 1: Laravel 12 Scaffolding, Config, CORS & Rate Limiting
 
-- [ ] **T-01: Scaffold Laravel 12 API backend and install Pest**
+- [x] **T-01: Scaffold Laravel 12 API backend and install Pest**
   - **Depends on:** `H-01`
   - **Shell commands:**
     ```bash
@@ -22,7 +22,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     cd backend && php artisan --version && ./vendor/bin/pest
     ```
 
-- [ ] **T-02: Configure `.env.example`, `config/llm.php`, CORS, and named `throttle:ai` rate limiter**
+- [x] **T-02: Configure `.env.example`, `config/llm.php`, CORS, and named `throttle:ai` rate limiter**
   - **Depends on:** `T-01`
   - **Shell commands:**
     ```bash

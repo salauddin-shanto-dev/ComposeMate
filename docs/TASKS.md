@@ -81,7 +81,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 3: Writing Domain & HTTP API Layer
 
-- [ ] **T-05: Create backed Enums, `WritingRequestDTO`, and `PromptBuilder` with `<user_text>` fencing**
+- [x] **T-05: Create backed Enums, `WritingRequestDTO`, and `PromptBuilder` with `<user_text>` fencing**
   - **Depends on:** `T-04`
   - **Shell commands:**
     ```bash
@@ -98,7 +98,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     find backend/app/Enums backend/app/Services/Writing backend/app/DTOs -name '*.php' -exec php -l {} +
     ```
 
-- [ ] **T-06: Create Form Requests and `ProcessWritingAction`**
+- [x] **T-06: Create Form Requests and `ProcessWritingAction`**
   - **Depends on:** `T-05`
   - **Shell commands:**
     ```bash
@@ -114,7 +114,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     find backend/app/Http/Requests/Api/V1 backend/app/Actions/Writing -name '*.php' -exec php -l {} +
     ```
 
-- [ ] **T-07: Implement `WritingAssistantController`, `/api/v1/ai/*` routes, and centralized JSON exception rendering**
+- [x] **T-07: Implement `WritingAssistantController`, `/api/v1/ai/*` routes, and centralized JSON exception rendering**
   - **Depends on:** `T-06`
   - **Shell commands:**
     ```bash

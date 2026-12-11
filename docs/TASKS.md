@@ -164,7 +164,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 5: Frontend Scaffolding & UI Components
 
-- [ ] **T-10: Scaffold React + TypeScript + Vite app and define domain types**
+- [x] **T-10: Scaffold React + TypeScript + Vite app and define domain types**
   - **Depends on:** `H-01`, `T-09`
   - **Shell commands:**
     ```bash
@@ -180,7 +180,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     cd frontend && npx tsc --noEmit
     ```
 
-- [ ] **T-11: Build `WritingForm`, `OutputPanel`, and responsive CSS styling**
+- [x] **T-11: Build `WritingForm`, `OutputPanel`, and responsive CSS styling**
   - **Depends on:** `T-10`
   - **Shell commands:**
     ```bash

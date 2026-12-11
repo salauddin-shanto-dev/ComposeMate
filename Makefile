@@ -1,5 +1,10 @@
 .DEFAULT_GOAL := help
 
+NVM_BIN := $(shell if ! command -v npm >/dev/null 2>&1 && [ -s "$$HOME/.nvm/nvm.sh" ]; then bash -c '. "$$HOME/.nvm/nvm.sh" && dirname "$$(command -v npm)"'; fi)
+ifneq ($(NVM_BIN),)
+export PATH := $(NVM_BIN):$(PATH)
+endif
+
 .PHONY: help setup dev backend frontend test check
 
 help: ## List available commands

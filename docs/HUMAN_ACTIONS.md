@@ -28,7 +28,7 @@ These steps require your local environment, external accounts, secrets, or live 
 - **Steps:**
   1. Open [Google AI Studio](https://aistudio.google.com/apikey) and sign in with your Google account.
   2. Click **Create API key** and copy the generated key.
-  3. Confirm the currently active free-tier Gemini Flash model ID (expected default: `gemini-2.5-flash`) in the Google AI Studio model list or Gemini API docs.
+  3. Confirm the currently active free-tier Gemini Flash model ID (expected default: `gemini-3.5-flash-lite`) in the Google AI Studio model list or Gemini API docs.
   4. Keep the key private — never paste it into chat, git commits, or frontend files.
 
 ---
@@ -42,7 +42,7 @@ These steps require your local environment, external accounts, secrets, or live 
      LLM_PROVIDER=gemini
      LLM_API_KEY=your-real-gemini-api-key-here
      LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta
-     LLM_MODEL=gemini-2.5-flash
+     LLM_MODEL=gemini-3.5-flash-lite
      LLM_TIMEOUT=30
      LLM_TEMPERATURE=0.7
      LLM_MAX_TOKENS=1500

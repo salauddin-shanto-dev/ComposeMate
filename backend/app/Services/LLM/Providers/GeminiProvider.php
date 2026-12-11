@@ -12,6 +12,7 @@ use App\Exceptions\LLM\LLMTimeoutException;
 use App\Services\LLM\Contracts\LLMServiceInterface;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 
 final readonly class GeminiProvider implements LLMServiceInterface
 {
@@ -74,6 +75,13 @@ final readonly class GeminiProvider implements LLMServiceInterface
         }
 
         if ($response->failed()) {
+            Log::warning('LLM provider request failed.', [
+                'provider' => 'gemini',
+                'model' => $this->model,
+                'http_status' => $response->status(),
+                'upstream_status' => $response->json('error.status'),
+            ]);
+
             throw new LLMProviderException();
         }
 

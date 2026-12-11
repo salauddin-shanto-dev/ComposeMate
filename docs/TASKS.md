@@ -133,7 +133,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 4: Automated Testing (Pest with `Http::fake()`)
 
-- [ ] **T-08: Write Pest unit tests for `LLMManager` and `GeminiProvider`**
+- [x] **T-08: Write Pest unit tests for `LLMManager` and `GeminiProvider`**
   - **Depends on:** `T-07`
   - **Shell commands:**
     ```bash
@@ -147,7 +147,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     cd backend && ./vendor/bin/pest tests/Unit/Services/LLM
     ```
 
-- [ ] **T-09: Write Pest feature tests for `/api/v1/ai/*` covering all 10 required scenarios**
+- [x] **T-09: Write Pest feature tests for `/api/v1/ai/*` covering all 10 required scenarios**
   - **Depends on:** `T-08`
   - **Shell commands:**
     ```bash

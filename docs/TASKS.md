@@ -229,7 +229,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
 
 ## Stage 7: End-to-End Verification, README & Interview Prep
 
-- [ ] **T-14: Run full automated check suite (`make check`) and verify live end-to-end smoke test**
+- [x] **T-14: Run full automated check suite (`make check`) and verify live end-to-end smoke test**
   - **Depends on:** `T-13`, `H-02`, `H-03`, `H-04`
   - **Shell commands:**
     ```bash
@@ -243,7 +243,7 @@ Follow tasks strictly in order (`T-01` -> `T-15`). Never mark a task `[x]` until
     ```
     Plus developer confirmation of `H-04` (Generate, Rewrite, Improve, Copy, Regenerate working live in `http://localhost:5173`).
 
-- [ ] **T-15: Author `README.md` and `docs/INTERVIEW_PREP.md`**
+- [x] **T-15: Author `README.md` and `docs/INTERVIEW_PREP.md`**
   - **Depends on:** `T-14`
   - **Shell commands:**
     ```bash

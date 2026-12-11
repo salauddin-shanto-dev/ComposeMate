@@ -6,6 +6,15 @@ It is designed as a clean, production-conscious reference architecture demonstra
 
 ---
 
+## Screenshots
+
+### Main Interface
+![ComposeMate Main Interface](docs/screenshots/main-interface.png)
+
+### Generated Output
+![ComposeMate Generated Output](docs/screenshots/generated-output.png)
+
+
 ## Core Features
 
 1. **Generate Text** — Drafts new text (`professional_email`, `workplace_message`, `job_application`, `customer_support`) from context, tone, language, and optional instructions.
